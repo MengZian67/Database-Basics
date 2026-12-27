@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Database Basics | Loue Jay Montebon</title>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="progress"></div>
+  <nav>
+    <strong>Database Basics</strong>
+    <div>
+      <a href="#abstract">Abstract</a>
+      <a href="#concepts">Concepts</a>
+      <a href="#demo">SQL demo</a>
+      <a href="#resources">Resources</a>
+      <button id="theme">Dark mode</button>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div>
+      <h1>Database Basics Learning Website</h1>
+      <p>Welcome to the Database Basics Learning Website. This website introduces the fundamental concepts of databases, explains how data is organized and managed, and provides learning materials including documents, presentations, videos, and additional resources.</p>
+      <a class="btn" href="#concepts">Start learning</a>
+    </div>
+    <aside class="glass profile">
+      <img src="Loue.jpg" alt="Loue Jay Montebon">
+      <h2>Loue Jay Montebon</h2>
+      <p>BS Information Management<br>Shu-Te University</p>
+      <p>Student ID: s25101333<br>Email: s25101333@shute.edu.tw</p>
+    </aside>
+  </header>
+
+  <main>
+    <section id="abstract" class="glass">
+      <h2>Abstract</h2>
+      <p>A database is a structured collection of related information that allows users to efficiently store, organize, retrieve, and manage data. Databases are essential in modern applications such as schools, hospitals, banks, businesses, libraries, and online shopping systems. They help reduce data redundancy, improve security, ensure data accuracy, and support decision-making. Understanding database fundamentals provides a strong foundation for learning advanced topics such as Database Management Systems (DBMS), SQL, normalization, relationships, database security, and web-based database applications.</p>
+    </section>
+
+    <section class="glass">
+      <h2>Learning objectives</h2>
+      <ul class="checks">
+        <li>Understand what a database is</li>
+        <li>Explain the importance of databases</li>
+        <li>Identify database components</li>
+        <li>Recognize the purpose of a DBMS</li>
+        <li>Understand basic SQL concepts</li>
+        <li>Explain data relationships</li>
+        <li>Understand normalization</li>
+        <li>Recognize security practices</li>
+        <li>Identify real-world applications</li>
+      </ul>
+    </section>
+
+    <section id="concepts">
+      <h2>Key concepts</h2>
+      <div class="grid">
+        <article class="glass"><span>🗄️</span><h3>What is a database?</h3><p>An organized collection of related data that can be searched, updated and managed.</p></article>
+        <article class="glass"><span>⭐</span><h3>Importance</h3><p>Keeps information accurate, quick to find, safe to share and useful for decisions.</p></article>
+        <article class="glass"><span>🧩</span><h3>Components</h3><p>Tables hold records (rows) and fields (columns). Primary and foreign keys connect them.</p></article>
+        <article class="glass"><span>⚙️</span><h3>DBMS</h3><p>Software that creates and controls databases, such as MySQL, PostgreSQL and Oracle.</p></article>
+        <article class="glass"><span>💬</span><h3>SQL basics</h3><p>SELECT reads data, INSERT adds it, UPDATE changes it and DELETE removes it.</p></article>
+        <article class="glass"><span>🔗</span><h3>Relationships</h3><p>One-to-one: student and ID card. One-to-many: department and teachers. Many-to-many: students and courses.</p></article>
+        <article class="glass"><span>📐</span><h3>Normalization</h3><p>1NF, 2NF and 3NF organize tables to reduce repeated data and update errors.</p></article>
+        <article class="glass"><span>🔒</span><h3>Security</h3><p>Passwords, user permissions, encryption and backups protect data.</p></article>
+        <article class="glass"><span>🌍</span><h3>Applications</h3><p>Banking, hospitals, schools, e-commerce, libraries and airline reservations.</p></article>
+      </div>
+    </section>
+
+    <section id="demo" class="glass">
+      <h2>Try a SQL query</h2>
+      <p>Choose a course to filter the students table.</p>
+      <div class="filters">
+        <button data-course="All" class="active">All</button>
+        <button data-course="BSIM">BSIM</button>
+        <button data-course="BSIT">BSIT</button>
+      </div>
+      <pre id="query">SELECT * FROM students;</pre>
+      <table>
+        <thead><tr><th>ID</th><th>Name</th><th>Course</th></tr></thead>
+        <tbody id="rows"></tbody>
+      </table>
+    </section>
+
+    <section id="resources">
+      <h2>Resources</h2>
+      <div class="grid">
+        <a class="res pdf" href="Database Basics Research Paper.pdf" target="_blank">📄 Full Paper (PDF)</a>
+        <a class="res ppt" href="Database Basics Presentation.pptx" target="_blank">📊 PowerPoint Presentation</a>
+        <a class="res word" href="Database Basics Research Paper.docx" target="_blank">📘 Word Document</a>
+        <a class="res video" href="report.mp4" target="_blank">🎥 Reporting Video</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>© 2026 Loue Jay Montebon<br>Database Basics Learning Website<br>Shu-Te University</footer>
+  <script src="script.js"></script>
+</body>
+</html>
